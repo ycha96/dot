@@ -1,0 +1,6 @@
+[dotfiles]
+"~/.zshrc" = { source = "zshrc" }
+"~/.config/starship.toml" = { source = "starship.toml" }
+"~/.config/git/config" = { source = "gitconfig" }
+"~/.config/git/ignore" = { source = "gitignore" }
+"~/Library/Application Support/Code/User/settings.json" = { source = "vscode-settings.json" }
