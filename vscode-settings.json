@@ -1,0 +1,14 @@
+{
+    "workbench.activityBar.compact": true,
+    "workbench.activityBar.location": "top",
+    "window.density.layout": "compact",
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "github.copilot.enable": {
+        "*": false
+    },
+    "chat.viewSessions.orientation": "stacked",
+    "workbench.startupEditor": "none",
+    // "workbench.colorTheme": "Light Modern",
+    "update.showReleaseNotes": false,
+    "terminal.integrated.stickyScroll.enabled": false
+}
