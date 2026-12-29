@@ -4,3 +4,4 @@
 "~/.config/git/config" = { source = "gitconfig" }
 "~/.config/git/ignore" = { source = "gitignore" }
 "~/Library/Application Support/Code/User/settings.json" = { source = "vscode-settings.json" }
+"~/.config/ghostty/config.ghostty" = { source = "config.ghostty" }

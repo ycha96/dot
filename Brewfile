@@ -9,6 +9,7 @@ brew "bat"
 brew "zoxide"
 brew "starship"
 brew "jq"
+brew "yq"
 
 cask "visual-studio-code"
 cask "raycast"

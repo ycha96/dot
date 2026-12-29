@@ -10,5 +10,6 @@
     "workbench.startupEditor": "none",
     // "workbench.colorTheme": "Light Modern",
     "update.showReleaseNotes": false,
+    "editor.stickyScroll.enabled": true,
     "terminal.integrated.stickyScroll.enabled": false
 }
